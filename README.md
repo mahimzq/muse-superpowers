@@ -37,12 +37,12 @@ Every skill was **safety-screened** before inclusion — anything with suspiciou
 ## ⚡ Quick install
 
 ### Option 1 — Muse (recommended)
-1. Download [`mahim-skills-pack.zip`](mahim-skills-pack.zip) from this repo
-2. Give the ZIP to your Muse and say: **"Install these skills"**
-3. Done — your Muse now has 1,088 new skills 🎉
+1. Copy this repo link: `https://github.com/mahimzq/mahim-skills`
+2. Give the link to your Muse and say: **"Install these skills"**
+3. Done — your Muse installs all 1,088 skills from the `skills/` folder 🎉
 
 ### Option 2 — Any other AI assistant
-1. Unzip the pack and open the skill folder you need
+1. Open the `skills/` folder and pick the skill you need
 2. Copy the `SKILL.md` content into your chat
 3. Say: **"Follow this skill whenever I ask about this topic"**
 
