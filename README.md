@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🚀 Mahim Skills Pack
+# 🚀 Muse Superpowers
 
 ### 1,088 curated AI agent skills — design, development, UI/UX, cinematic video, Facebook post design, marketing & personal AI agents
 
-[![Skills](https://img.shields.io/badge/skills-1%2C088-blueviolet?style=for-the-badge)](https://github.com/mahimzq/mahim-skills)
-[![Format](https://img.shields.io/badge/format-SKILL.md-black?style=for-the-badge)](https://github.com/mahimzq/mahim-skills)
-[![Free](https://img.shields.io/badge/price-FREE-brightgreen?style=for-the-badge)](https://github.com/mahimzq/mahim-skills)
+[![Skills](https://img.shields.io/badge/skills-1%2C088-blueviolet?style=for-the-badge)](https://github.com/mahimzq/muse-superpowers)
+[![Format](https://img.shields.io/badge/format-SKILL.md-black?style=for-the-badge)](https://github.com/mahimzq/muse-superpowers)
+[![Free](https://img.shields.io/badge/price-FREE-brightgreen?style=for-the-badge)](https://github.com/mahimzq/muse-superpowers)
 
 **Collected, screened and organised by [Mahim](https://github.com/mahimzq) — founder of [eWebCity](https://ewebcity.co.uk) 🇬🇧**
 
@@ -37,7 +37,7 @@ Every skill was **safety-screened** before inclusion — anything with suspiciou
 ## ⚡ Quick install
 
 ### Option 1 — Muse (recommended)
-1. Copy this repo link: `https://github.com/mahimzq/mahim-skills`
+1. Copy this repo link: `https://github.com/mahimzq/muse-superpowers`
 2. Give the link to your Muse and say: **"Install these skills"**
 3. Done — your Muse installs all 1,088 skills from the `skills/` folder 🎉
 
@@ -48,7 +48,7 @@ Every skill was **safety-screened** before inclusion — anything with suspiciou
 
 ### Option 3 — Developers
 ```bash
-git clone https://github.com/mahimzq/mahim-skills.git
+git clone https://github.com/mahimzq/muse-superpowers.git
 ```
 
 ---
